@@ -1,0 +1,7 @@
+CPFA_loop_functions_autogen/timestamp: \
+	/Users/andresalviar/Downloads/CPFA_Base_ARGoS-main/source/CPFA/CMakeLists.txt \
+	/Users/andresalviar/Downloads/CPFA_Base_ARGoS-main/source/CPFA/CPFA_loop_functions.cpp \
+	/Users/andresalviar/Downloads/CPFA_Base_ARGoS-main/source/CPFA/CPFA_loop_functions.h \
+	/Users/andresalviar/Downloads/CPFA_Base_ARGoS-main/source/CPFA/CPFA_qt_user_functions.cpp \
+	/Users/andresalviar/Downloads/CPFA_Base_ARGoS-main/source/CPFA/CPFA_qt_user_functions.h \
+	/opt/homebrew/bin/cmake
